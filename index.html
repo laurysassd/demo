@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shuffle Casino — Live Stream</title>
+  <meta name="description" content="Shuffle Casino — Live stream, promotions and schedule. Join the stream and follow for the latest giveaways!">
+  <style>
+    :root {
+      --accent: #7c3aed;
+      --bg: #0f172a;
+      --card: #0b1220;
+      --muted: #9aa4bf;
+    }
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg, #071024 0%, var(--bg) 100%);
+      color: #e6eef8;
+    }
+    .container { max-width: 1100px; margin: 40px auto; padding: 20px }
+    header { display: flex; align-items: center; gap: 16px }
+    .logo { width: 64px; height: 64px; border-radius: 10px; background: #111; display: flex; align-items: center; justify-content: center; font-weight: 700 }
+    h1 { margin: 0; font-size: 24px }
+    p.lead { color: var(--muted); margin: 6px 0 18px }
+
+    .grid { display: grid; grid-template-columns: 1fr 380px; gap: 20px }
+    .card { 
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); 
+      padding: 18px; 
+      border-radius: 12px; 
+      box-shadow: 0 6px 20px rgba(2,6,23,0.6);
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .stream-frame { width: 100%; height: 420px; border-radius: 8px; overflow: hidden; background: #000 }
+    .stream-meta { display: flex; justify-content: space-between; align-items: center; margin-top: 12px }
+    .btn { background: var(--accent); color: white; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-weight: 600; transition: background 0.2s }
+    .btn:hover { background: #6d28d9 }
+
+    a { color: var(--accent); transition: color 0.2s }
+    a:hover { color: #a78bfa; text-decoration: underline }
+
+    ul.schedule { list-style: none; padding: 0; margin: 0 }
+    ul.schedule li { padding: 10px 8px; border-radius: 8px; margin-bottom: 8px; background: linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.0)); display: flex; justify-content: space-between; transition: background 0.2s }
+    ul.schedule li.today { background: rgba(124,58,237,0.15) }
+
+    footer { margin-top: 20px; color: var(--muted); font-size: 13px }
+
+    @media(max-width:880px) {
+      .grid { grid-template-columns: 1fr }
+      .stream-frame { height: 260px }
+      .card { padding: 16px }
+    }
+    .warning { color: #ef4444; font-weight: bold }
+    .age-banner {
+      background: #ef4444;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Age restriction banner -->
+  <div class="age-banner">
+    🎲 This website is intended for adults only. Gambling is restricted to 18+ or 21+ depending on your country’s laws.
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="https://via.placeholder.com/200x200.png?text=Shuffle+Casino" 
+             alt="Shuffle Casino logo — live streaming" 
+             style="width:56px;height:56px;border-radius:8px;object-fit:cover">
+      </div>
+      <div>
+        <h1>Shuffle Casino — Live Stream</h1>
+        <p class="lead">Watch live, win prizes, and follow updates. Weekend streams only — join us!</p>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div id="streamArea">
+          <div class="stream-frame">
+            <iframe src="https://player.kick.com/kuntakis" 
+                    width="100%" height="100%" frameborder="0" allowfullscreen></iframe>
+          </div>
+          <div class="stream-meta">
+            <div>
+              <strong id="liveStatus">Stream preview</strong>
+              <div style="color:var(--muted);font-size:13px">Check the schedule and join live on Kick</div>
+            </div>
+            <div>
+              <a class="btn" href="https://k
